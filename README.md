@@ -24,8 +24,10 @@ In mobile and domestic robotics, single-viewpoint object detection often fails d
    ```bash
    python main.py
    ```
+   
  ## Sample Output
+ ![Sample Detection Output](sample_output.png)
+ 
  ## Limitations & Next Steps
 - **Monocular Depth Assumption:** Distance estimation assumes a fixed reference object width; future iterations will integrate stereo/depth cameras or monocular depth models.
 - **Middleware Integration:** Wrap the perception loop into a ROS 2 node emitting velocity commands when LOW_CONFIDENCE_REPOSITION is triggered.
-![Sample Detection Output](sample_output.png)
