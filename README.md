@@ -13,7 +13,7 @@ In mobile and domestic robotics, single-viewpoint object detection often fails d
 ## Setup & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com/HaniyaRidho/adaptive-vision-perception.git https://github.com/HaniyaRidho/adaptive-vision-perception.git
+   git clone [https://github.com/HaniyaRidho/adaptive-vision-perception.git](https://github.com/HaniyaRidho/adaptive-vision-perception.git)
    cd adaptive-vision-perception
    ```
 2. Install dependencies:
