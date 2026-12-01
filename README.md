@@ -13,6 +13,19 @@ In mobile and domestic robotics, single-viewpoint object detection often fails d
 ## Setup & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com/HaniyaRidho/adaptive-vision-perception.git
+   git clone https://github.com/HaniyaRidho/adaptive-vision-perception.git https://github.com/HaniyaRidho/adaptive-vision-perception.git
    cd adaptive-vision-perception
    ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the script (press q to quit):
+   ```bash
+   python main.py
+   ```
+ ## Sample Output
+ ## Limitations & Next Steps
+- **Monocular Depth Assumption:** Distance estimation assumes a fixed reference object width; future iterations will integrate stereo/depth cameras or monocular depth models.
+- **Middleware Integration:** Wrap the perception loop into a ROS 2 node emitting velocity commands when LOW_CONFIDENCE_REPOSITION is triggered.
+![Sample Detection Output](sample_output.png)
